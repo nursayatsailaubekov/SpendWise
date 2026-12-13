@@ -1,16 +1,130 @@
-# React + Vite
+# SpendWise
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SpendWise is a personal finance management web application designed for university students. It helps users track their income and expenses, manage monthly budgets, monitor spending habits, and organize savings goals.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dashboard** — overview of balance, income, expenses, and recent transactions.
+- **Transaction Management** — add, edit, delete, search, and filter transactions.
+- **Budget Tracking** — create and monitor monthly budgets by category.
+- **Savings Goals** — set financial goals and track progress.
+- **Profile & Settings** — manage user preferences and application settings.
+- **Responsive Design** — optimized for desktop, tablet, and mobile devices.
+- **Local Storage** — stores application data in the browser.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Vite
+- CSS3
+- React Router
+- Browser Local Storage
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+SpendWise/
+│
+├── spendwise/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── context/
+│   │   ├── data/
+│   │   ├── hooks/
+│   │   ├── styles/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
+│
+└── README.md
+```
+
+*The structure above is illustrative. Some folders may differ depending on the final implementation.*
+
+## Requirements
+
+Before running the project, make sure you have installed:
+
+- [Node.js](https://nodejs.org/) (LTS version recommended)
+- npm (included with Node.js)
+- Git (optional, for cloning the repository)
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+### 2. Open the project directory
+
+```bash
+cd SpendWise/spendwise
+```
+
+If you cloned the repository directly into the `spendwise` directory, simply run:
+
+```bash
+cd spendwise
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+### 5. Open the application
+
+Vite will display a local development URL in the terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+Open this address in your browser to use SpendWise.
+
+## Production Build
+
+To create an optimized production build, run:
+
+```bash
+npm run build
+```
+
+To preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## Data Storage
+
+SpendWise uses the browser's Local Storage to persist application data.
+
+- Data is stored locally in the browser.
+- Data is not automatically synchronized between different browsers or devices.
+- Clearing the browser's Local Storage will remove the saved application data.
+
+## Notes
+
+- This project is a frontend application.
+- No backend server or external database is required to run the application.
+- Use fictional data when testing the application.
+
+---
+
+**SpendWise — Take control of your money, one step at a time.**
